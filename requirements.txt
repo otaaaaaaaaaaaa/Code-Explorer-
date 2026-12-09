@@ -1,0 +1,7 @@
+
+fastapi
+uvicorn[standard]
+line-bot-sdk>=3.17,<4
+supabase>=2.0,<3
+openpyxl
+python-dotenv
